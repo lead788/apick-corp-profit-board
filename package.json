@@ -1,0 +1,25 @@
+{
+  "name": "apick-corp-profit-board",
+  "version": "1.0.0",
+  "description": "기업 손익 현황판 — 법인의 매출·영업이익·순이익을 사업연도별로 표로 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "corp-profit-board": "bin/corp-profit-board.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/corp-profit-board.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "finance",
+    "company"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
